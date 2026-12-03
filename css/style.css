@@ -1,0 +1,50 @@
+/* DESIGN SYSTEM */
+
+:root {
+  --shadow-sm: 0 2px 8px rgba(25, 23, 43, 0.04);
+  --shadow-md: 0 8px 24px rgba(25, 23, 43, 0.06);
+
+  --transition: 200ms ease;
+
+  --color-primary: #7654e8;
+  --color-primary-hover: #6240d0;
+  --color-secondary: #20bcd4;
+
+  --color-bg: #f8f9fc;
+  --color-surface: #ffffff;
+
+  --color-text: #19172b;
+  --color-text-muted: #77758a;
+
+  --color-border: #e8e8f0;
+
+  --radius-button: 10px;
+  --radius-card: 16px;
+  --radius-modal: 20px;
+
+  --body-font: "Inter", sans-serif;
+  --button-font: "Rubik", sans-serif;
+}
+
+/* reset */
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  line-height: 1.2;
+  letter-spacing: -1px;
+}
+
+body {
+  font-family: var(--body-font);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  width: 95%;
+  background: var(--color-bg);
+}
+
+.heading {
+}
