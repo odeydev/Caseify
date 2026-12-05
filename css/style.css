@@ -84,7 +84,7 @@ textarea {
   margin-bottom: 40px;
   width: 100%;
   min-height: 200px;
-  padding: 40px 15px 40px 15px;
+  padding: 20px 12px;
   outline: none;
   border: 2px solid var(--color-border);
   line-height: 1.2;
@@ -101,6 +101,7 @@ textarea::placeholder {
 }
 
 textarea:focus {
+  border: 2px solid var(--color-primary);
   box-shadow: 0 0 5px var(--color-primary);
 }
 
@@ -123,6 +124,10 @@ textarea:focus {
   font-size: 13px;
   transition: var(--transition);
   cursor: pointer;
+}
+
+.active {
+  background: var(--color-primary);
 }
 
 #none {
